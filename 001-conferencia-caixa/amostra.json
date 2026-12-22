@@ -1,0 +1,4 @@
+[
+  { "id": "CX-01", "tipo": "entrada", "centavos": 4500 },
+  { "id": "CX-02", "tipo": "saida", "centavos": 1290 }
+]
